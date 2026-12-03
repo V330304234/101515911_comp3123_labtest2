@@ -1,37 +1,29 @@
-import React, {useState, useEffect} from 'react'
+import React, {useState} from 'react'
 import {useWeather} from '../contexts/WeatherContext.jsx'
-import { getWeather } from '../services/WeatherService'
+
 
 function WeatherSearch() {
     const [searchCity, setSearchCity] = useState('')
-    const {setCity, setWeather, setLoading, setError} = useWeather()
+    const {setCity} = useWeather()
     const handleSearch = () => {
+
         if (!searchCity.trim()) {
             return
         }
+
         setCity(searchCity.trim())
-        setLoading(true)
-        setError(null)
-        getWeather(searchCity.trim()).subscribe({
-            next: (data) => {
-                setWeather(data)
-                setLoading(false)
-            },
-            error: (err) => {
-                setError(err.message)
-                setLoading(false)
-            }
-        })
     }
     return (
-        <div className="search">
-            <div className="search-input">
+        <div className="container mt-4">
+            <div className="input-group">
                 <input
                 type="text"
+                className="form-control"
+                placeholder="Enter city name"
                 value={searchCity}
                 onChange={(e) => setSearchCity(e.target.value)}
                 />
-                <button className="search-button" onClick={handleSearch}>
+                <button className="btn btn-primary" onClick={handleSearch}>
                     Search
                 </button>
             </div>
