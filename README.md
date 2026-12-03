@@ -1,16 +1,61 @@
-# React + Vite
+# Weather App – COMP3123 Lab Test 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Student Information
+- **Student Name:** Vinoj Rajendnra
+- **Student ID:** 101515911
+- **Course:** COMP3123 – Full Stack Development
 
-Currently, two official plugins are available:
+## Project Description
+This is a simple React app that display the current weather for any city
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Search functionality.
+- Display temperature and weather conditions.
+- Display feels-like temperature, humidity, wind speed, pressure, and visibility.
+- Light mode and dark mode.
+- Error handling for invalid city names.
+- Weather data retrieved using Axios and RxJS Observables.
 
-## React Compiler
+## Technologies Used
+- React
+- JavaScript
+- Vite
+- Bootstrap
+- CSS
+- Axios
+- RxJS
+- OpenWeatherMap API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation and Setup
 
-## Expanding the ESLint configuration
+1. Clone the repository:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate into the project folder:
+
+   ```bash
+   cd 101515911_comp3123_labtest2
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env` file in the root folder and add your OpenWeatherMap API key:
+
+   ```env
+   VITE_WEATHER_API_KEY=your_api_key_here
+   ```
+
+5. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Screenshots
