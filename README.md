@@ -6,7 +6,7 @@
 - **Course:** COMP3123 – Full Stack Development
 
 ## Project Description
-This is a simple React app that display the current weather for any city
+This is a simple React app that display the current weather for any city using the OpenWeatherMap API. 
 
 ## Features
 - Search functionality.
