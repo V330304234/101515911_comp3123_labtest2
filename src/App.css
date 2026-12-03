@@ -41,3 +41,12 @@ header h1 {
 .weather-details p {
   margin-bottom: 10px;
 }
+body.dark {
+  background: #19191d;
+  color: white;
+}
+
+body.dark .app-container {
+  background: #1e293b;
+  color: white;
+}
