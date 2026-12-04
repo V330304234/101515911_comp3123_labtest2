@@ -59,3 +59,28 @@ This is a simple React app that display the current weather for any city using t
    ```
 
 ## Screenshots
+
+
+
+
+
+Railway deployment/Guangzhou China Weather/LightMode
+
+<img width="1309" height="813" alt="Screenshot 2026-12-03 at 6 59 09 PM" src="https://github.com/user-attachments/assets/9a1b4477-c33a-44e7-924c-e12262efd065" />
+
+<img width="1852" height="809" alt="Screenshot 2026-12-03 at 6 58 31 PM" src="https://github.com/user-attachments/assets/446fa7db-ac1c-42ef-aa02-1d897cc9f0bc" />
+
+
+Error Handling/Darkmode/Toronto Weather
+<img width="919" height="854" alt="Screenshot 2026-12-03 at 6 28 34 PM" src="https://github.com/user-attachments/assets/ea4d652e-2fea-41c0-a6bd-c3039ede5aa0" />
+
+
+
+Postman Screenshots
+
+<img width="1107" height="960" alt="Screenshot 2026-12-03 at 6 37 52 PM" src="https://github.com/user-attachments/assets/a4d4b4e1-5ccf-4d0e-87ce-8c63933b292b" />
+<img width="1104" height="956" alt="Screenshot 2026-12-03 at 6 38 42 PM" src="https://github.com/user-attachments/assets/47feeb86-7fcb-4135-96ed-dca71ce61a32" />
+<img width="1057" height="618" alt="Screenshot 2026-12-03 at 6 38 46 PM" src="https://github.com/user-attachments/assets/6cfcd484-a6fa-4703-b25c-cb97eb1205bd" />
+
+
+
